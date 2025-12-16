@@ -109,7 +109,7 @@ La température contrôle l'aléatoire de la génération : plus elle est basse,
 
 #### b) Impact de Top-K (`top_k`)
 
-Top-K limite l'échantillonnage aux *K* jetons les plus probables.
+Top-K limite l'échantillonnage aux K jetons les plus probables.
 
 ![Figure 2 : Performance de l'hyperparamètre top_k](img/top_k_graph.png)
 
